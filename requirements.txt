@@ -1,0 +1,25 @@
+# for additional pywaggle install options, see: https://github.com/waggle-sensor/pywaggle#installation-guides
+sage-data-client==0.8.0
+Pillow==10.1.0
+transformers==4.45.1
+einops==0.7.0
+timm==0.9.12
+
+# Moondream ONNX ver
+tokenizers==0.20.1
+onnx==1.17.0
+onnxruntime==1.20.1
+
+# API
+fastapi==0.109.0
+uvicorn==0.26.0
+python-multipart==0.0.8
+pydantic==2.5.3
+
+# huggingface-hub==0.20.1
+# accelerate==0.25.0
+# torch==2.1.2
+# torchvision==0.16.2
+
+# Discord
+discord-webhook==1.3.1

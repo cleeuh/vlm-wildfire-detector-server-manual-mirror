@@ -1,0 +1,27 @@
+version: "3"
+services:
+  vlm-wildfire-detector-server:
+    image: vlm-wildfire-detector-server:latest
+    # container_name: vlm-wildfire-detector-server
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+      # PROD
+      - SAGE_USER=xxx
+      - SAGE_PASS=xxx
+      - DISCORD_WEBHOOK_URL_W069=https://discord.com/api/webhooks/xxx
+      - DISCORD_WEBHOOK_URL_W097=https://discord.com/api/webhooks/xxx
+      - DISCORD_WEBHOOK_URL_W069_ALERT=https://discord.com/api/webhooks/xxx
+      - DISCORD_WEBHOOK_URL_W097_ALERT=https://discord.com/api/webhooks/xxx
+      - DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/xxx
+      - DISCORD_WEBHOOK_URL_ALERT=https://discord.com/api/webhooks/xxx
+      - EMAIL_USER=xxx@gmail.com
+      - EMAIL_PASS=xxx
+      - EMAIL_SEND_TO=xxx@hawaii.edu
+      - OPENAI_API_KEY=sk-xxx
+      - AZURE_API_KEY=xxx
+      - API_SECRET=xxx
+    volumes:
+      - /mnt/vlm-wildfire-detector-server/data:/app/data
+    ports:
+      - 4024:4024
